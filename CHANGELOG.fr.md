@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=7f424a47e73b25aea9c702ebe5292d6c7ae417a484c460770e7c4f5eabf2fdcd -->
+<!-- phil-dev source-sha256=cc1fe49d5d1fc604dad138ff5da4733e06d5e6ef475c1cdebf392faf11d1cc31 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,9 +7,15 @@ Tous les changements notables de `tilttek/bingo` sont consignés dans ce fichier
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.2.3-alpha - 2026-12-22
 
-La prochaine version est la 0.2.2-alpha.
+### Sécurité
+
+- Refuse `twig/twig` avant la 3.32.1 quand il est installé : la version de sécurité de Twig du 2026-12-21 corrige les
+  avis sur les versions antérieures, qui ne sont plus acceptées. Les avis corrigés : `CVE-2026-156287` (élevé),
+  `CVE-2026-156288`, `CVE-2026-156285` et `CVE-2026-156286`.
+
+## 0.2.2-alpha - 2026-12-01
 
 ### Sécurité
 
