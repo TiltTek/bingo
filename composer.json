@@ -26,6 +26,7 @@
         "tilttek/activity": "^0.1.1@dev"
     },
     "require-dev": {
+        "phil/bench": "^0.1@dev",
         "phpunit/phpunit": "^13.4",
         "symfony/mercure": "^0.10",
         "twig/twig": "^3.32.1"
@@ -50,7 +51,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-main": "0.2.x-dev"
+            "dev-main": "0.3.x-dev"
         }
     }
 }
